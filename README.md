@@ -9,7 +9,7 @@ This guide shows how to create a Python virtual environment, install requirement
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 
-# macOs
+# MacOs
 python3 -m venv .venv
 source .venv/bin/activat
 
@@ -24,7 +24,7 @@ pip install -r requirements.txt
 # Windows (PowerShell or CMD)
 streamlit run electricity_app.py
 
-# macOS / Linux
+# MacOS / Linux
 streamlit run electricity_app.py
 
 💡 Using the App
